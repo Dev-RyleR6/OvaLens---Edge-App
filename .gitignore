@@ -18,6 +18,9 @@ env/
 db/*.db
 db/*.sqlite
 
+# Local scan images
+local_scans/
+
 # Secrets and credentials
 *.pem
 *.key
