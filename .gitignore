@@ -15,6 +15,7 @@ env/
 .venv/
 
 # Local database files
+db/
 db/*.db
 db/*.sqlite
 
